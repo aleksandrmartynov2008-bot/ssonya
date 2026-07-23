@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Соня ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="page">
+
+
+<div class="heart">
+❤️
+</div>
+
+
+<h1>Соня</h1>
+
+
+<p class="main-text">
+Я собрал маленькие воспоминания нашего пути ❤️
+</p>
+
+
+<p class="small-text">
+История нашей любви ✨
+</p>
+
+
+
+<button class="start-btn" onclick="showMenu(); playMusic();">
+Открыть нашу историю ✨
+</button>
+
+
+
+<div class="menu" id="menu">
+
+
+<button class="menu-button" onclick="window.location.href='path.html'">
+💋 Наш путь
+</button>
+
+
+<button class="menu-button" onclick="window.location.href='album.html'">
+📷 Маленький альбом
+</button>
+
+
+<button class="menu-button" onclick="window.location.href='together.html'">
+📆 Вместе
+</button>
+
+
+<button class="menu-button" onclick="window.location.href='love.html'">
+❤️‍🔥 Почему я тебя люблю
+</button>
+
+
+</div>
+
+
+<div class="menu" id="menu">
+
+<button class="menu-button" onclick="openBlock('path')">
+💋 Наш путь
+</button>
+
+<button class="menu-button" onclick="openBlock('album')">
+📷 Маленький альбом
+</button>
+
+<button class="menu-button" onclick="openBlock('together')">
+📆 Вместе
+</button>
+
+<button class="menu-button" onclick="openBlock('love')">
+❤️‍🔥 Почему я тебя люблю
+</button>
+
+</div>
+
+
+<div class="music-box">
+
+<button class="menu-button" id="musicBtn" onclick="playMusic()">
+🎵 Наша песня
+</button>
+
+<audio id="music" loop>
+    <source src="music/song.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

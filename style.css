@@ -1,0 +1,641 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    background:
+    linear-gradient(
+        135deg,
+        #fff,
+        #ffd6e5
+    );
+
+    font-family: "Segoe UI", sans-serif;
+    color: #6b3048;
+}
+.page {
+
+    width: 90%;
+    max-width: 420px;
+
+    text-align: center;
+
+    background: rgba(255,255,255,0.7);
+
+    padding: 40px 25px;
+
+    border-radius: 35px;
+
+    box-shadow:
+    0 15px 40px rgba(200,80,130,0.15);
+
+    animation: appear 1.5s ease;
+
+}
+
+
+.heart {
+
+    font-size: 75px;
+
+    animation: heartbeat 2s infinite;
+
+}
+
+
+h1 {
+
+    font-family: "Brush Script MT", cursive;
+
+    font-size: 55px;
+
+    margin: 10px;
+
+    color: #d85b8b;
+
+}
+
+
+.main-text {
+
+    font-size: 22px;
+
+    line-height: 1.5;
+
+}
+
+
+.start-btn {
+
+    margin-top: 30px;
+
+    padding: 16px 50px;
+
+    border: none;
+
+    border-radius: 40px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #ee91b5,
+        #d95b8b
+    );
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    box-shadow:
+    0 10px 25px rgba(220,80,130,0.3);
+
+}
+
+
+.menu button {
+
+    width:100%;
+
+    margin:10px 0;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:25px;
+
+    background:white;
+
+    color:#c94f80;
+
+    font-size:18px;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,0.08);
+
+}
+
+
+@keyframes heartbeat {
+
+0% {
+transform:scale(1);
+}
+
+50% {
+transform:scale(1.15);
+}
+
+100% {
+transform:scale(1);
+}
+
+}
+
+
+@keyframes appear {
+
+from {
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+to {
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+.small-text {
+
+    margin-top:20px;
+
+    font-size:15px;
+
+    color:#a56b82;
+
+    font-style:italic;
+
+}
+
+
+.heart,
+h1,
+.main-text,
+.small-text,
+.start-btn {
+
+    animation:
+    appear 1.5s ease;
+
+}
+.story {
+
+    width:90%;
+    max-width:600px;
+
+    margin:auto;
+
+    padding:30px 0;
+
+}
+
+
+.story h1 {
+
+    text-align:center;
+
+}
+
+
+.intro {
+
+    text-align:center;
+
+    color:#a56b82;
+
+}
+
+
+.card {
+
+    background:white;
+
+    margin:25px 0;
+
+    padding:25px;
+
+    border-radius:30px;
+
+    box-shadow:
+    0 10px 25px rgba(200,80,130,0.15);
+
+    animation:appear 1s ease;
+
+}
+
+
+.card h2 {
+
+    color:#d65b8b;
+
+}
+
+
+.card h3 {
+
+    color:#7b4058;
+
+}
+
+
+.card p {
+
+    line-height:1.6;
+
+}
+
+
+.special {
+
+    border:2px solid #f09abb;
+
+}
+
+
+.photo-place {
+
+    margin-top:20px;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    background:#ffe5ef;
+
+    text-align:center;
+
+    color:#c46a8d;
+
+}
+
+
+.finish {
+
+    text-align:center;
+
+    font-style:italic;
+
+    margin:40px 0;
+
+    color:#b25b7d;
+
+}
+
+
+.menu-link {
+
+    display:block;
+
+    width:100%;
+
+    margin:10px 0;
+
+    padding:18px;
+
+    border-radius:25px;
+
+    background:white;
+
+    color:#c94f80;
+
+    font-size:18px;
+
+    text-decoration:none;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,0.08);
+
+}
+
+
+.menu-button {
+
+    display: block;
+
+    width: 100%;
+
+    margin: 10px 0;
+
+    padding: 18px;
+
+    border-radius: 25px;
+
+    background: white;
+
+    color: #c94f80;
+
+    font-size: 18px;
+
+    text-decoration: none;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+
+    cursor: pointer;
+
+}
+
+
+.menu {
+
+    display: none;
+
+    margin-top: 30px;
+
+}
+.timer {
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:10px;
+
+    margin-top:40px;
+
+    flex-wrap:wrap;
+
+}
+
+
+.time-box {
+
+    background:white;
+
+    width:110px;
+
+    padding:20px 10px;
+
+    border-radius:25px;
+
+    box-shadow:
+    0 10px 25px rgba(200,80,130,0.15);
+
+}
+
+
+.time-box span {
+
+    font-size:35px;
+
+    color:#d85b8b;
+
+    font-weight:bold;
+
+}
+
+
+.time-box p {
+
+    margin:5px;
+
+    color:#8b5268;
+
+}.love-list {
+
+    margin-top:40px;
+
+}
+
+
+.love-card {
+
+    background:white;
+
+    margin:15px 0;
+
+    padding:20px;
+
+    border-radius:25px;
+
+    color:#7b4058;
+
+    font-size:18px;
+
+    line-height:1.5;
+
+    box-shadow:
+    0 8px 20px rgba(200,80,130,0.12);
+
+    animation:appear 1s ease;
+
+}
+
+
+.love-card.special {
+
+    background:#ffe5ef;
+
+    border:2px solid #f09abb;
+
+    color:#d85b8b;
+
+    font-size:22px;
+
+    text-align:center;
+
+}.album {
+
+    margin-top:40px;
+
+}
+
+
+
+.album-card {
+
+    background:white;
+
+    margin:25px 0;
+
+    padding:25px;
+
+    border-radius:30px;
+
+    box-shadow:
+    0 10px 25px rgba(200,80,130,0.15);
+
+    animation:appear 1s ease;
+
+}
+
+
+
+.album-card h2 {
+
+    color:#d85b8b;
+
+}
+
+
+
+.album-card p {
+
+    line-height:1.6;
+
+    color:#7b4058;
+
+}
+
+
+
+.photo-place {
+
+    margin-top:20px;
+
+    min-height:200px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#ffe5ef;
+
+    border-radius:25px;
+
+    color:#c46a8d;
+
+    font-size:18px;
+
+}.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Для телефона */
+@media (max-width: 600px) {
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .gallery img {
+        height: 180px;
+        border-radius: 15px;
+    }
+
+}#viewer {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.85);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+#viewer img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 20px;
+}/* Плавное появление сайта */
+body {
+    animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* Появление блоков */
+.hero,
+.album-header,
+.gallery,
+.block {
+    animation: showBlock 1s ease forwards;
+}
+
+@keyframes showBlock {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Красивое увеличение кнопок */
+.hero a {
+    transition: 0.3s;
+}
+
+.hero a:hover {
+    transform: scale(1.08);
+}
+
+
+/* Эффект на фотографиях */
+.gallery img {
+    transition: 0.4s;
+}
+
+.gallery img:hover {
+    transform: translateY(-5px) scale(1.03);
+}.hearts {
+    position: absolute;
+    top: 20px;
+    width: 100%;
+    text-align: center;
+    font-size: 25px;
+    opacity: 0.5;
+    animation: float 3s infinite ease-in-out;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}.photo-place img {
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    border-radius: 20px;
+    object-fit: cover;
+    display: block;
+    margin: 15px auto;
+}
+.music-box {
+    margin-top: 30px;
+}
